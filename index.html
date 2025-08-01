@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden - Authentic Indian Cuisine</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <script src="js/script.js"></script>
+
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+    <nav class="nav">
+        <a href="index.html" class="logo">🕉️ Spice Garden</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li class="nav-item">
+                <a href="#menu">Menu</a>
+                <div class="dropdown">
+                    <a href="#" onclick="showMenuCategory('special')">Chef's Special</a>
+                    <a href="#" onclick="showMenuCategory('breakfast')">Breakfast</a>
+                    <a href="#" onclick="showMenuCategory('lunch')">Lunch</a>
+                    <a href="#" onclick="showMenuCategory('dinner')">Dinner</a>
+                </div>
+            </li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+</header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Authentic Indian Flavors</h1>
+            <p>Experience the rich heritage of Indian cuisine with traditional recipes passed down through generations, crafted with love and authentic spices</p>
+            <div class="cta-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Menu</a>
+                <a href="#contact" class="btn btn-secondary">Reserve Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about fade-in">
+        <div class="about-content">
+            <h2>Our Heritage</h2>
+            <p>Welcome to Spice Garden, where authentic Indian flavors come alive in every dish. Our journey began with a passion for preserving traditional recipes while presenting them in a contemporary setting.</p>
+            <p>From the aromatic biryanis of Hyderabad to the rich curries of Punjab, we bring you the diverse culinary treasures of India, prepared with the finest spices and ingredients sourced directly from the subcontinent.</p>
+            <a href="#menu" class="btn btn-primary">Discover Our Flavors</a>
+        </div>
+        <div class="about-image">
+            <img src="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 400'><rect fill='%238B4513' width='400' height='400'/><circle fill='%23FFD700' opacity='0.3' cx='200' cy='200' r='100'/><text x='200' y='220' text-anchor='middle' fill='white' font-size='60'>🍛</text></svg>" alt="Indian Restaurant Interior">
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="menu-container">
+            <h2>Our Authentic Menu</h2>
+            <div class="menu-tabs">
+                <div class="menu-tab active" onclick="showMenuCategory('special')">Chef's Special</div>
+                <div class="menu-tab" onclick="showMenuCategory('breakfast')">Breakfast</div>
+                <div class="menu-tab" onclick="showMenuCategory('lunch')">Lunch</div>
+                <div class="menu-tab" onclick="showMenuCategory('dinner')">Dinner</div>
+            </div>
+
+            <!-- Chef's Special -->
+            <div id="special" class="menu-category active">
+                <div class="menu-grid">
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="👑"></div>
+                        <div class="spice-level">🌶️🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Maharaja Thali</h3>
+                            <p>Royal feast with Dal Makhani, Butter Chicken, Lamb Rogan Josh, Basmati Rice, Naan, and traditional sweets</p>
+                            <div class="menu-price">₹1,299</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍖"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Hyderabadi Biryani</h3>
+                            <p>Aromatic basmati rice layered with tender mutton, saffron, mint, and traditional spices, slow-cooked in dum style</p>
+                            <div class="menu-price">₹899</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🦐"></div>
+                        <div class="spice-level">🌶️🌶️🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Kerala Fish Curry</h3>
+                            <p>Fresh kingfish cooked in coconut milk with curry leaves, tamarind, and traditional Kerala spices</p>
+                            <div class="menu-price">₹649</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Breakfast -->
+            <div id="breakfast" class="menu-category">
+                <div class="menu-grid">
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🥞"></div>
+                        <div class="spice-level">🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Masala Dosa</h3>
+                            <p>Crispy fermented crepe filled with spiced potato curry, served with coconut chutney and sambar</p>
+                            <div class="menu-price">₹189</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🫓"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Chole Bhature</h3>
+                            <p>Fluffy deep-fried bread served with spicy chickpea curry, pickled onions, and mint chutney</p>
+                            <div class="menu-price">₹229</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🥣"></div>
+                        <div class="spice-level">🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Upma</h3>
+                            <p>Savory semolina porridge tempered with mustard seeds, curry leaves, and mixed vegetables</p>
+                            <div class="menu-price">₹149</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🧇"></div>
+                        <div class="spice-level">🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Idli Sambar</h3>
+                            <p>Steamed rice cakes served with lentil curry, coconut chutney, and tomato chutney</p>
+                            <div class="menu-price">₹129</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lunch -->
+            <div id="lunch" class="menu-category">
+                <div class="menu-grid">
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍛"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Butter Chicken</h3>
+                            <p>Tender chicken in rich tomato-based curry with cream, butter, and aromatic spices</p>
+                            <div class="menu-price">₹399</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🥘"></div>
+                        <div class="spice-level">🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Paneer Makhani</h3>
+                            <p>Cottage cheese cubes in creamy tomato gravy with cashews and traditional spices</p>
+                            <div class="menu-price">₹329</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍚"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Rajma Chawal</h3>
+                            <p>Kidney bean curry served with steamed basmati rice, pickles, and papad</p>
+                            <div class="menu-price">₹249</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🫘"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Dal Tadka</h3>
+                            <p>Yellow lentils tempered with cumin, garlic, and onions, served with rice and roti</p>
+                            <div class="menu-price">₹199</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dinner -->
+            <div id="dinner" class="menu-category">
+                <div class="menu-grid">
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍖"></div>
+                        <div class="spice-level">🌶️🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Lamb Rogan Josh</h3>
+                            <p>Kashmiri delicacy with tender lamb in aromatic gravy of yogurt, garlic, and Kashmiri chilies</p>
+                            <div class="menu-price">₹799</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍗"></div>
+                        <div class="spice-level">🌶️🌶️🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Chicken Vindaloo</h3>
+                            <p>Goan specialty with chicken marinated in vinegar and spices, cooked with potatoes</p>
+                            <div class="menu-price">₹449</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🫛"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Palak Paneer</h3>
+                            <p>Fresh cottage cheese in creamy spinach gravy with ginger, garlic, and traditional spices</p>
+                            <div class="menu-price">₹349</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🐟"></div>
+                        <div class="spice-level">🌶️🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Fish Tikka Masala</h3>
+                            <p>Grilled fish in rich tomato-onion gravy with bell peppers and aromatic spices</p>
+                            <div class="menu-price">₹549</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🥖"></div>
+                        <div class="spice-level">🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Garlic Naan & Dal Makhani</h3>
+                            <p>Butter-brushed garlic naan with creamy black lentils slow-cooked overnight</p>
+                            <div class="menu-price">₹299</div>
+                        </div>
+                    </div>
+                    <div class="menu-item fade-in">
+                        <div class="menu-item-image" data-emoji="🍛"></div>
+                        <div class="spice-level">🌶️🌶️</div>
+                        <div class="menu-item-content">
+                            <h3>Vegetable Biryani</h3>
+                            <p>Fragrant basmati rice layered with mixed vegetables, saffron, and traditional biryani spices</p>
+                            <div class="menu-price">₹399</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="team-container">
+            <h2>Our Master Chefs</h2>
+            <div class="team-grid">
+                <div class="team-member fade-in">
+                    <div class="team-avatar">👨‍🍳</div>
+                    <h3>Chef Rajesh Kumar</h3>
+                    <div class="role">Head Chef & Owner</div>
+                    <p>Master of North Indian cuisine with 20+ years of experience. Trained under legendary chefs in Delhi and Mumbai, specializing in Mughlai and Punjabi dishes.</p>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-avatar">👩‍🍳</div>
+                    <h3>Chef Priya Nair</h3>
+                    <div class="role">South Indian Specialist</div>
+                    <p>Kerala-born chef bringing authentic South Indian flavors. Expert in traditional recipes from Tamil Nadu, Kerala, Karnataka, and Andhra Pradesh.</p>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-avatar">👨‍🍳</div>
+                    <h3>Chef Arjun Singh</h3>
+                    <div class="role">Tandoor Master</div>
+                    <p>Specialist in tandoor cooking and grilled delicacies. His expertise in marination and clay oven techniques creates perfectly cooked kebabs and naans.</p>
+                </div>
+                <div class="team-member fade-in">
+                    <div class="team-avatar">👩‍🍳</div>
+                    <div class="role">Dessert Chef</div>
+                    <h3>Chef Meera Sharma</h3>
+                    <p>Traditional Indian sweets and dessert specialist. Creates authentic mithai, kulfi, and contemporary fusion desserts with Indian flavors.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <div class="blog-container">
+            <h2>Spice Stories & Culture</h2>
+            <div class="blog-grid">
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">March 15, 2025</div>
+                        <h3>The Secret of Perfect Biryani</h3>
+                        <p>Discover the art of layering, the importance of saffron, and the traditional dum cooking method that makes our Hyderabadi biryani truly exceptional.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">March 10, 2025</div>
+                        <h3>Spice Journey: From Farm to Plate</h3>
+                        <p>Follow our spices from the plantations of Kerala and Karnataka to your plate, understanding how we source and blend authentic Indian spices.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">March 5, 2025</div>
+                        <h3>Regional Flavors of India</h3>
+                        <p>Explore the diverse culinary landscape of India - from the creamy gravies of Punjab to the coconut-based curries of Kerala.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">February 28, 2025</div>
+                        <h3>Tandoor Cooking Mastery</h3>
+                        <p>Learn about the ancient art of tandoor cooking, from the clay oven construction to achieving the perfect char on naans and kebabs.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">February 20, 2025</div>
+                        <h3>Vegetarian Delights of India</h3>
+                        <p>Celebrating India's rich vegetarian heritage with innovative paneer dishes, dal preparations, and seasonal vegetable curries.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+                <div class="blog-post fade-in">
+                    <div class="blog-image"></div>
+                    <div class="blog-content">
+                        <div class="blog-date">February 15, 2025</div>
+                        <h3>Festival Foods & Traditions</h3>
+                        <p>Discover how we celebrate Indian festivals through food - from Diwali sweets to Holi colors, each festival has its special dishes.</p>
+                        <a href="#" class="read-more">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="contact-container">
+            <div class="contact-info fade-in">
+                <h2>Visit Our Restaurant</h2>
+                <div class="contact-details">
+                    <div>📍 456 Spice Market, Little India District</div>
+                    <div>📞 +91 98765 43210</div>
+                    <div>✉️ namaste@spicegarden.com</div>
+                    <div>🕒 Daily: 11:00 AM - 10:30 PM</div>
+                    <div>🎉 Special Hours During Festivals</div>
+                </div>
+            </div>
+            <div class="contact-form fade-in">
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" placeholder="Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <textarea rows="4" placeholder="Special Dietary Requirements or Requests"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Book Table</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Spice Garden - Authentic Indian Restaurant. All rights reserved. 🙏</p>
+    </footer>
+
+</body>
+</html>
